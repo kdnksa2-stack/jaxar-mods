@@ -7,10 +7,10 @@
  "Mods": [
   {
    "Key": "sahra",
-   "Version": "0.5.3",
-   "Sha256": "4354f07fc8d17a6d460c577e18bcb5addbc4789ca6f1115e5425f5251054ae2e",
-   "Size": 7140380,
-   "Time": 1798172724
+   "Version": "0.5.4",
+   "Sha256": "240d077afc35214ac50d3ac8b225cbd1a895cb94b10d01fdc296bc244e1ce599",
+   "Size": 7204130,
+   "Time": 1798174174
   },
   {
    "Key": "riyadh",
@@ -28,17 +28,17 @@
   },
   {
    "Key": "van",
-   "Version": "1.2.1",
-   "Sha256": "d05e39bacea7b2091c619068d0aadc2ae3f9f2f92f433359dac63ecc920098ed",
-   "Size": 6006871,
-   "Time": 1798172724
+   "Version": "1.2.2",
+   "Sha256": "9f41bbabf5ba6712c5210b2b67a55461680c38ca1146a7baee5cbbc65db9c264",
+   "Size": 6076533,
+   "Time": 1798174174
   },
   {
    "Key": "key",
-   "Version": "1.2.0",
-   "Sha256": "db3524abeb67aa189dfeeebd1994f9343a7e74496623bb4dba98866ec86009f5",
-   "Size": 15073,
-   "Time": 1798167074
+   "Version": "1.3.0",
+   "Sha256": "9888903c94004cc94cebcf0822bdae574ac00c5ddda02fa7f412cf7af06e9f09",
+   "Size": 15260,
+   "Time": 1798174174
   },
   {
    "Key": "live",
