@@ -14,10 +14,10 @@
   },
   {
    "Key": "riyadh",
-   "Version": "0.2.2",
-   "Sha256": "f5cc00bb4f6adee9935c289646c3212a1658475a2c8a7d71ebe148c8f181a7af",
-   "Size": 45515913,
-   "Time": 1798173628
+   "Version": "0.2.3",
+   "Sha256": "3efb4f551489e7fa4590b470a4ad9d0b8a2e0a2ec01bd4a74c78f3cefb447640",
+   "Size": 46393551,
+   "Time": 1798175374
   },
   {
    "Key": "flash",
