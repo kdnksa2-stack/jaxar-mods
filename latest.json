@@ -41,11 +41,18 @@
    "Time": 1798174174
   },
   {
+   "Key": "phone",
+   "Version": "4.1.0",
+   "Sha256": "bd62c3112b8a69795b44f25dcfeea7ab137fc2e4096254878230b98d8aa0e4fd",
+   "Size": 1565540,
+   "Time": 1798185204
+  },
+  {
    "Key": "live",
-   "Version": "0.1.1",
-   "Sha256": "0f700b383aafb22291f8e05f2dfa55df1fea45898201504d9a277149ddaa63df",
-   "Size": 2783,
-   "Time": 1798173586
+   "Version": "0.1.2",
+   "Sha256": "f1c2e43addb1cad8020577f2603875a0c1965568ce6062111dea6d9ad575f651",
+   "Size": 2802,
+   "Time": 1798185204
   }
  ]
 }

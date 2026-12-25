@@ -7,6 +7,7 @@
 | Riyadh map | King Fahd Road, Olaya, villas, dunes |
 | Flash to Pass | Traffic opens the lane for high beams, police and ambulance |
 | Key | The remote key app for the JAXAR cars |
+| XenFold Z2 Phone | A folding phone on your screen (add it from the UI apps list) |
 
 ## Install and update
 
