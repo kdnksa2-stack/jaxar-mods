@@ -7,10 +7,10 @@
  "Mods": [
   {
    "Key": "sahra",
-   "Version": "0.5.4",
-   "Sha256": "240d077afc35214ac50d3ac8b225cbd1a895cb94b10d01fdc296bc244e1ce599",
-   "Size": 7204130,
-   "Time": 1798174174
+   "Version": "0.5.5",
+   "Sha256": "d8b65b1a601ff6ac0912a69563eb85b030879747f74f090d5b4e4ca2bf6b84e8",
+   "Size": 7370223,
+   "Time": 1798177320
   },
   {
    "Key": "riyadh",
