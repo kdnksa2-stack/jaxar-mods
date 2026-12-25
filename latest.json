@@ -14,10 +14,10 @@
   },
   {
    "Key": "riyadh",
-   "Version": "0.2.1",
-   "Sha256": "7f31791407e02558d7ef6d1185d69d5881aa7e361b09fd833ec3fa138369d41a",
-   "Size": 45420359,
-   "Time": 1798172724
+   "Version": "0.2.2",
+   "Sha256": "f5cc00bb4f6adee9935c289646c3212a1658475a2c8a7d71ebe148c8f181a7af",
+   "Size": 45515913,
+   "Time": 1798173628
   },
   {
    "Key": "flash",
@@ -42,10 +42,10 @@
   },
   {
    "Key": "live",
-   "Version": "0.1.0",
-   "Sha256": "0f7ca1063576db959e7825cd1cf1bc859615674c92aeacb7cf5dcff98e611f6d",
-   "Size": 2792,
-   "Time": 1798172722
+   "Version": "0.1.1",
+   "Sha256": "0f700b383aafb22291f8e05f2dfa55df1fea45898201504d9a277149ddaa63df",
+   "Size": 2783,
+   "Time": 1798173586
   }
  ]
 }
