@@ -21,3 +21,7 @@ You can also copy the zips from `mods` into the game's `mods` folder yourself.
 
 Riyadh street layout: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
 Unofficial mods, not made by BeamNG GmbH.
+
+## Updating while the game is open
+
+The Live Update mod lets `jaxar` change the mods while BeamNG is running. The first time, close the game once and type `jaxar`. After that you can leave the game open.
