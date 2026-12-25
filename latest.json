@@ -1,0 +1,44 @@
+{
+ "App": {
+  "Version": 2,
+  "Sha256": "d7d93b7ee5c7eeb68613e388e392797f772b3d9b6733faf515403af67cec43e4",
+  "Size": 7419006
+ },
+ "Mods": [
+  {
+   "Key": "sahra",
+   "Version": "0.5.2",
+   "Sha256": "7491315acd95dd862ae7d6105fbff1ef6e1a6b22f9a284070b3f06707b8fa3dc",
+   "Size": 7003670,
+   "Time": 1798167072
+  },
+  {
+   "Key": "riyadh",
+   "Version": "0.2.0",
+   "Sha256": "5b7ea0e5493c7ca5988d342114eb7bb745bad114305b3d4648ba25ef25a2edd8",
+   "Size": 43270091,
+   "Time": 1798166708
+  },
+  {
+   "Key": "flash",
+   "Version": "0.3.0",
+   "Sha256": "4e827dfefb3cc271c64a586e05fa4a423841089365d74fcf8382e285205d5772",
+   "Size": 5886,
+   "Time": 1798166190
+  },
+  {
+   "Key": "van",
+   "Version": "1.2.0",
+   "Sha256": "4a35b93a8c1f00878c96c05dd5f0ce3177e8c0052278a71a8e516bd494509428",
+   "Size": 5935643,
+   "Time": 1798166436
+  },
+  {
+   "Key": "key",
+   "Version": "1.2.0",
+   "Sha256": "db3524abeb67aa189dfeeebd1994f9343a7e74496623bb4dba98866ec86009f5",
+   "Size": 15073,
+   "Time": 1798167074
+  }
+ ]
+}
