@@ -4,6 +4,7 @@
 |---|---|
 | Sahra | Desert SUV with Sport, Pickup and Undercover versions |
 | SARAB | Ladder-frame 4x4: long, short, pickup and double cab, engines, beds and off-road parts |
+| HABOOB | Ladder-frame 4x4: SUV and four-door pickup in Dune, Raid, Expedition and Monster versions |
 | Van | Family, Cargo and Ambulance |
 | Riyadh map | King Fahd Road, Olaya, villas, dunes |
 | Flash to Pass | Traffic opens the lane for high beams, police and ambulance |
