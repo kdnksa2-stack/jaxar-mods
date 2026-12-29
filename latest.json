@@ -7,10 +7,10 @@
  "Mods": [
   {
    "Key": "riyadh",
-   "Version": "0.8.2",
-   "Sha256": "456f15890443e6786297a5c1c76a84a8821cc04f2b96175ae21d7de9ea72a90e",
-   "Size": 96096092,
-   "Time": 1798526988
+   "Version": "0.9.0",
+   "Sha256": "e1831b4d1972cc61bfce3693232b2786459e1d3eeb4e76f838286abc7097be8d",
+   "Size": 100453147,
+   "Time": 1798529440
   },
   {
    "Key": "flash",
@@ -63,10 +63,10 @@
   },
   {
    "Key": "evan",
-   "Version": "0.2.0",
-   "Sha256": "23a83d46ad9caa342f45a2fca5b6cacb2874fc1a29d17424dc7ffa610c5fe9ce",
-   "Size": 16841644,
-   "Time": 1798527324
+   "Version": "0.2.1",
+   "Sha256": "63eb6915574ba5612fba694320be654f9625599d94edc99481835f88314bea57",
+   "Size": 16817670,
+   "Time": 1798529364
   }
  ],
  "Gone": [
