@@ -2,7 +2,6 @@
 
 | Mod | What it is |
 |---|---|
-| Sahra | Desert SUV with Sport, Pickup and Undercover versions |
 | SARAB | Ladder-frame 4x4: long, short, pickup and double cab, engines, beds and off-road parts |
 | HABOOB | Ladder-frame 4x4: SUV and four-door pickup in Dune, Raid, Expedition and Monster versions |
 | SAHEL | Four-door sedan: Comfort, Sport V6 and two all-wheel drive hybrids. First version |
