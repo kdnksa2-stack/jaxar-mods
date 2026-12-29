@@ -7,10 +7,9 @@
 | SAHEL | Four-door sedan: Comfort, Sport V6 and two all-wheel drive hybrids. First version |
 | Electric Van | New electric van in 12 versions and a pickup: sliding doors, lifting tailgate, dual motors. First version |
 | Van | Family, Cargo and Ambulance |
-| Riyadh map | King Fahd Road, Olaya, villas, dunes |
+| Riyadh map | Straight streets, travel road with cloverleafs and tunnels, big checkpoint, Aqaba road to Al Baha, drag strip, race track, two-floor dealership, gas and charging stations |
 | Flash to Pass | Traffic opens the lane for high beams, police and ambulance |
 | Key | The remote key app for the JAXAR cars |
-| XenFold Z2 Phone | A folding phone on your screen (add it from the UI apps list) |
 
 ## Install and update
 

@@ -1,16 +1,16 @@
 {
  "App": {
-  "Version": 4,
-  "Sha256": "96370b749b7cf3785b707f63466332efad7f064269e4b5dde991b1d9c217b278",
+  "Version": 5,
+  "Sha256": "45bad9696783f3103958ae8fc3ce161355e4c1c587457efcd055363b7c8911bf",
   "Size": 7440510
  },
  "Mods": [
   {
    "Key": "riyadh",
-   "Version": "0.7.1",
-   "Sha256": "55758f68fd256090ce05fb5dd57e0eed334c3d4b060f4685505debc9c535e34b",
-   "Size": 71649800,
-   "Time": 1798356492
+   "Version": "0.8.0",
+   "Sha256": "78d5ac6cd7d7c62ea663910e094fe77cbb7e93a31b2b6605435859ec4bba579d",
+   "Size": 91401057,
+   "Time": 1798520716
   },
   {
    "Key": "flash",
@@ -32,13 +32,6 @@
    "Sha256": "9888903c94004cc94cebcf0822bdae574ac00c5ddda02fa7f412cf7af06e9f09",
    "Size": 15260,
    "Time": 1798174174
-  },
-  {
-   "Key": "phone",
-   "Version": "4.1.0",
-   "Sha256": "bd62c3112b8a69795b44f25dcfeea7ab137fc2e4096254878230b98d8aa0e4fd",
-   "Size": 1565540,
-   "Time": 1798185204
   },
   {
    "Key": "live",
@@ -63,10 +56,10 @@
   },
   {
    "Key": "sahel",
-   "Version": "0.1.0",
-   "Sha256": "b41f7a8f02337c91c2c089a601f5dd9da0b037ceb1b3ef78731ba46379857934",
-   "Size": 18164025,
-   "Time": 1798514218
+   "Version": "0.1.1",
+   "Sha256": "d92dbdcc8714da86fd426282cb2683db29171b3e6410f1aa0f79c9d761fcc909",
+   "Size": 17770977,
+   "Time": 1798519758
   },
   {
    "Key": "evan",
@@ -77,6 +70,7 @@
   }
  ],
  "Gone": [
-  "sahra"
+  "sahra",
+  "phone"
  ]
 }
