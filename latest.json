@@ -67,6 +67,13 @@
    "Sha256": "9f95f3dd0a415e73975a8dabea8cbf8da91f9f45491b4a7a54e9eb194a60197d",
    "Size": 15178559,
    "Time": 1798330958
+  },
+  {
+   "Key": "sahel",
+   "Version": "0.1.0",
+   "Sha256": "b41f7a8f02337c91c2c089a601f5dd9da0b037ceb1b3ef78731ba46379857934",
+   "Size": 18164025,
+   "Time": 1798514218
   }
  ]
 }
