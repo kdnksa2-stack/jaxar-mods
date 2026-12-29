@@ -56,17 +56,17 @@
   },
   {
    "Key": "sahel",
-   "Version": "0.1.1",
-   "Sha256": "d92dbdcc8714da86fd426282cb2683db29171b3e6410f1aa0f79c9d761fcc909",
-   "Size": 17770977,
-   "Time": 1798519758
+   "Version": "0.1.2",
+   "Sha256": "f896ca3209ca57cbf2e69916cd5927e46d7e132df82aaf3ffc610e9cc5c50bff",
+   "Size": 17771075,
+   "Time": 1798535514
   },
   {
    "Key": "evan",
-   "Version": "0.2.1",
-   "Sha256": "63eb6915574ba5612fba694320be654f9625599d94edc99481835f88314bea57",
-   "Size": 16817670,
-   "Time": 1798529364
+   "Version": "0.2.2",
+   "Sha256": "d320a51190329f265d318cdcf00a34aac92e098d684795322506f7f5ec5a1454",
+   "Size": 16350829,
+   "Time": 1798535556
   }
  ],
  "Gone": [
