@@ -49,10 +49,10 @@
   },
   {
    "Key": "haboob",
-   "Version": "0.1.1",
-   "Sha256": "9f95f3dd0a415e73975a8dabea8cbf8da91f9f45491b4a7a54e9eb194a60197d",
-   "Size": 15178559,
-   "Time": 1798330958
+   "Version": "0.1.2",
+   "Sha256": "b4e19f9495598d519d5582da7d14341c23253a16704cbc8be30cbfb0aeff6931",
+   "Size": 15192406,
+   "Time": 1798856644
   },
   {
    "Key": "sahel",
