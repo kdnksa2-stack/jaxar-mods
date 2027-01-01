@@ -63,10 +63,10 @@
   },
   {
    "Key": "evan",
-   "Version": "0.4.0",
-   "Sha256": "dc7ab74ffeb8b16f0a31e3b709fee0a248e618ddb793396b531f9ef3155466aa",
-   "Size": 17632887,
-   "Time": 1798797826
+   "Version": "0.5.0",
+   "Sha256": "8b020dc98fbc50a063de290a1041afafdca24c9e14d10035b9da006b2033571b",
+   "Size": 17633675,
+   "Time": 1798798308
   }
  ],
  "Gone": [
