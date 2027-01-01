@@ -7,10 +7,10 @@
  "Mods": [
   {
    "Key": "riyadh",
-   "Version": "0.9.4",
-   "Sha256": "9d982ffa0b09509c37c44d04ca427c0eaa7a106ea099bfc3a58a8377cbed2419",
-   "Size": 102711352,
-   "Time": 1798603250
+   "Version": "0.9.5",
+   "Sha256": "0f03efd79d9b57c06cf92a091e4a7c6a0cd4034e6e931b4a4267eb9d80fa7bea",
+   "Size": 102795012,
+   "Time": 1798789886
   },
   {
    "Key": "flash",
